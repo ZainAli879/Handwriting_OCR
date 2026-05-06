@@ -1,0 +1,11 @@
+opencv-python
+numpy
+easyocr
+scikit-image
+python-Levenshtein
+pytest
+tabulate
+Pillow
+openai
+streamlit
+PyMuPDF
